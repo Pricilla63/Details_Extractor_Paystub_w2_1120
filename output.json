@@ -1,0 +1,123 @@
+{
+  "finalisation": {
+    "Paystubs": [
+      {
+        "filename": "U16IXUM755T3LRW4XJLVV9TW-form_1_Paystubs-1.json",
+        "document_type": "paystub",
+        "employee_name": "Tyler Heather",
+        "employer_name": "Peloton Enterprises",
+        "pay_period_start_date": "01/01/2025",
+        "pay_period_end_date": "01/31/2025",
+        "ytd_earnings": "9583.34",
+        "status": "original"
+      },
+      {
+        "filename": "U16IXUM755T3LRW4XJLVV9TW-form_2_Paystubs-2.json",
+        "document_type": "paystub",
+        "employee_name": "Emily Heather",
+        "employer_name": "Peak Internal Medicine",
+        "pay_period_start_date": "02/03/2025",
+        "pay_period_end_date": "02/16/2025",
+        "ytd_earnings": "6720.00",
+        "status": "original"
+      },
+      {
+        "filename": "U16IXUM755T3LRW4XJLVV9TW-form_3_Paystubs-3.json",
+        "document_type": "paystub",
+        "employee_name": "Emily Heather",
+        "employer_name": "Peak Internal Medicine",
+        "pay_period_start_date": "10/20/2025",
+        "pay_period_end_date": "02/02/2025",
+        "ytd_earnings": "2240.00",
+        "status": "original"
+      },
+      {
+        "filename": "U16IXUM755T3LRW4XJLVV9TW-form_4_Paystubs-4 - Copy.json",
+        "document_type": "paystub",
+        "employee_name": "EMILY FARINEAU",
+        "employer_name": "HEALTHONE OF DENVER, INC",
+        "pay_period_start_date": "12/08/2024",
+        "pay_period_end_date": "12/21/2024",
+        "ytd_earnings": "116,239.43",
+        "status": "original"
+      },
+      {
+        "filename": "U16IXUM755T3LRW4XJLVV9TW-form_4_Paystubs-4_copy.json",
+        "document_type": "paystub",
+        "employee_name": "EMILY FARINEAU",
+        "employer_name": "HEALTHONE OF DENVER, INC",
+        "pay_period_start_date": "12/08/2024",
+        "pay_period_end_date": "12/21/2024",
+        "ytd_earnings": "116,239.43",
+        "status": "duplicate"
+      },
+      {
+        "filename": "U16IXUM755T3LRW4XJLVV9TW-form_5_Paystubs-5 - Copy.json",
+        "document_type": "paystub",
+        "employee_name": "EMILY FARINEAU",
+        "employer_name": "HEALTHONE OF DENVER, INC",
+        "pay_period_start_date": "12/10/2023",
+        "pay_period_end_date": "12/23/2023",
+        "ytd_earnings": "N/A",
+        "status": "original"
+      },
+      {
+        "filename": "U16IXUM755T3LRW4XJLVV9TW-form_5_Paystubs-5_copy.json",
+        "document_type": "paystub",
+        "employee_name": "EMILY FARINEAU",
+        "employer_name": "HEALTHONE OF DENVER, INC",
+        "pay_period_start_date": "19/20/2023 (invalid date)",
+        "pay_period_end_date": "12/23/2023",
+        "ytd_earnings": "N/A",
+        "status": "duplicate"
+      }
+    ],
+    "W2s": [
+      {
+        "filename": "U16IXUM755T3LRW4XJLVV9TW-form_2_Income W-2-2.json",
+        "document_type": "w2",
+        "employee_name": "Emily Farineau",
+        "employer_name": "CHC PAYROLL AGENT, INC",
+        "year": "2024",
+        "status": "original"
+      },
+      {
+        "filename": "U16IXUM755T3LRW4XJLVV9TW-form_3_Income W-2-3.json",
+        "document_type": "w2",
+        "employee_name": "Emily Farineau",
+        "employer_name": "N/A",
+        "year": "2024",
+        "status": "original"
+      }
+    ],
+    "1120": [
+      {
+        "filename": "1120 - Copy.json",
+        "document_type": "1120",
+        "company_name": "Garcia Event Catering",
+        "tax_year": "2023",
+        "beginning_date": "09/18/2023",
+        "end_date": "12/31/2023",
+        "status": "original"
+      },
+      {
+        "filename": "1120.json",
+        "document_type": "1120",
+        "company_name": "Garcia Event Catering",
+        "tax_year": "2023",
+        "beginning_date": "09/18/2023",
+        "end_date": "12/31/2023",
+        "status": "duplicate"
+      }
+    ],
+    "Invalid Files": [
+      {
+        "filename": "U16IXUM755T3LRW4XJLVV9TW-form_1_Income W-2-1.json",
+        "missing_fields": {
+          "employee_name": "",
+          "employer_name": ""
+        }
+      }
+    ]
+  }
+}
